@@ -1,0 +1,27 @@
+{
+ "musica_sofideb": {
+  "sounds": [
+   {
+    "name": "bernimod:batalla",
+    "stream": true
+   }
+  ]
+ },
+ "dudas": {
+  "sounds": [
+   "bernimod:dudas"
+  ]
+ },
+ "ay": {
+  "sounds": [
+   "bernimod:ay1",
+   "bernimod:ay2",
+   "bernimod:ay3"
+  ]
+ },
+ "adios": {
+  "sounds": [
+   "bernimod:adios"
+  ]
+ }
+}

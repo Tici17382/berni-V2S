@@ -1,0 +1,9 @@
+{
+ "item.bernimod.huevo_sorpresa": "Huevo Sorpresa",
+ "entity.bernimod.berni": "BERNI",
+ "entity.bernimod.sofideb": "SOFIDEB",
+ "entity.bernimod.huevo_lanzado": "Huevo Sorpresa",
+ "entity.bernimod.aliada": "Yuki",
+ "death.attack.bernimod.berni": "%1$s fue atrapado por %2$s",
+ "death.attack.bernimod.berni.player": "%1$s fue atrapado por %2$s"
+}

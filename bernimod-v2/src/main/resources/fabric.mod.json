@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "bernimod",
+  "version": "1.0.0",
+  "name": "La aventura de BERNI y SOFIDEB",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["cl.bernimod.BerniMod"],
+    "client": ["cl.bernimod.client.BerniModClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
